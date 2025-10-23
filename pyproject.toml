@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=80.9"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weight-tracker"
+version = "0.1.0"
+description = "A simple weight tracking application written in Python."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Wade K. Copeland", email = "wade@kingcopeland.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+  "pandas",
+  "numpy",
+  "matplotlib"
+]
+
+[project.urls]
+Homepage = "kingcopeland.com"
+Repository = "https://github.com/wkingc/weight-tracker-py"
+Issues = "https://github.com/wkingc/weight-tracker-py/issues"
